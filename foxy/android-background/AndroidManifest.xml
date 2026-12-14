@@ -1,0 +1,23 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.foxycord.android">
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <application>
+    <activity android:name="foxy.background.SetupActivity" android:process=":foxy_ai"
+        android:exported="true" android:taskAffinity="com.foxycord.android.foxy_ai"
+        android:label="Foxy IA em segundo plano"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <service android:name="foxy.background.BotService" android:process=":foxy_ai"
+        android:exported="false" android:stopWithTask="false" android:foregroundServiceType="specialUse">
+      <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+          android:value="User-started Discord bot that checks selected chats and replies through NVIDIA NIM" />
+    </service>
+  </application>
+</manifest>

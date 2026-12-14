@@ -1,0 +1,199 @@
+FoxyCord 0.4.0: TypeScript compilado; testes Node com host simulado. Rust/Android/QuickJS e NVIDIA autenticada não testados.
+
+TAP version 13
+# Subtest: sem chave não envia
+ok 1 - sem chave não envia
+  ---
+  duration_ms: 3.27863
+  type: 'test'
+  ...
+# Subtest: cancelar impede envio
+ok 2 - cancelar impede envio
+  ---
+  duration_ms: 0.795298
+  type: 'test'
+  ...
+# Subtest: NVIDIA: requisição e resultado local
+ok 3 - NVIDIA: requisição e resultado local
+  ---
+  duration_ms: 0.809229
+  type: 'test'
+  ...
+# Subtest: NVIDIA é o único provedor configurável
+ok 4 - NVIDIA é o único provedor configurável
+  ---
+  duration_ms: 0.673385
+  type: 'test'
+  ...
+# Subtest: mensagem longa não enviada
+ok 5 - mensagem longa não enviada
+  ---
+  duration_ms: 0.627405
+  type: 'test'
+  ...
+# Subtest: erro HTTP não revela resposta bruta
+ok 6 - erro HTTP não revela resposta bruta
+  ---
+  duration_ms: 0.75
+  type: 'test'
+  ...
+# Subtest: contexto isolado por conta e canal
+ok 7 - contexto isolado por conta e canal
+  ---
+  duration_ms: 1.334091
+  type: 'test'
+  ...
+# Subtest: limpar contexto não reenvia histórico
+ok 8 - limpar contexto não reenvia histórico
+  ---
+  duration_ms: 0.760566
+  type: 'test'
+  ...
+# Subtest: descarregar durante confirmação não envia
+ok 9 - descarregar durante confirmação não envia
+  ---
+  duration_ms: 1.010313
+  type: 'test'
+  ...
+# Subtest: tema original por padrão e AMOLED opcional
+ok 10 - tema original por padrão e AMOLED opcional
+  ---
+  duration_ms: 1.120949
+  type: 'test'
+  ...
+# Subtest: tema customizado inválido é rejeitado
+ok 11 - tema customizado inválido é rejeitado
+  ---
+  duration_ms: 0.713575
+  type: 'test'
+  ...
+# Subtest: tema pode ser restaurado
+ok 12 - tema pode ser restaurado
+  ---
+  duration_ms: 0.511932
+  type: 'test'
+  ...
+# Subtest: links: sinaliza domínio enganoso e HTTP
+ok 13 - links: sinaliza domínio enganoso e HTTP
+  ---
+  duration_ms: 1.176683
+  type: 'test'
+  ...
+# Subtest: links: domínio Discord conhecido sem garantia
+ok 14 - links: domínio Discord conhecido sem garantia
+  ---
+  duration_ms: 0.674206
+  type: 'test'
+  ...
+# Subtest: painel e reversão da interface compacta
+ok 15 - painel e reversão da interface compacta
+  ---
+  duration_ms: 0.888949
+  type: 'test'
+  ...
+# Subtest: transcrição envia bytes apenas após confirmação, sem chave ao CDN
+ok 16 - transcrição envia bytes apenas após confirmação, sem chave ao CDN
+  ---
+  duration_ms: 8.927742
+  type: 'test'
+  ...
+# Subtest: transcrição cancelada não baixa anexo
+ok 17 - transcrição cancelada não baixa anexo
+  ---
+  duration_ms: 1.173739
+  type: 'test'
+  ...
+# Subtest: transcrição rejeita outro domínio e OGG
+ok 18 - transcrição rejeita outro domínio e OGG
+  ---
+  duration_ms: 2.003539
+  type: 'test'
+  ...
+# Subtest: áudio WAV: medição de pico
+ok 19 - áudio WAV: medição de pico
+  ---
+  duration_ms: 2.680199
+  type: 'test'
+  ...
+# Subtest: mídia: metadados sem download
+ok 20 - mídia: metadados sem download
+  ---
+  duration_ms: 2.224311
+  type: 'test'
+  ...
+# Subtest: central: navegação real para perfis
+ok 21 - central: navegação real para perfis
+  ---
+  duration_ms: 0.72985
+  type: 'test'
+  ...
+# Subtest: cancelar conversão não baixa o anexo
+ok 22 - cancelar conversão não baixa o anexo
+  ---
+  duration_ms: 1.238056
+  type: 'test'
+  ...
+# Subtest: sem runtime Android próprio não tenta baixar nem enviar
+ok 23 - sem runtime Android próprio não tenta baixar nem enviar
+  ---
+  duration_ms: 0.895259
+  type: 'test'
+  ...
+# Subtest: sete perfis geram WAV real sem chamadas HTTP externas
+ok 24 - sete perfis geram WAV real sem chamadas HTTP externas
+  ---
+  duration_ms: 249.389668
+  type: 'test'
+  ...
+# Subtest: seletor de arquivos local funciona sem conexão
+ok 25 - seletor de arquivos local funciona sem conexão
+  ---
+  duration_ms: 50.910129
+  type: 'test'
+  ...
+# Subtest: descartar não exporta
+ok 26 - descartar não exporta
+  ---
+  duration_ms: 35.88454
+  type: 'test'
+  ...
+# Subtest: WAV inválido ou superior a 30 segundos não exporta
+ok 27 - WAV inválido ou superior a 30 segundos não exporta
+  ---
+  duration_ms: 6.529398
+  type: 'test'
+  ...
+# Subtest: WAV com cabeçalho truncado não exporta
+ok 28 - WAV com cabeçalho truncado não exporta
+  ---
+  duration_ms: 0.957693
+  type: 'test'
+  ...
+# Subtest: Voice Studio rejeita anexo externo, efêmero ou comprimido
+ok 29 - Voice Studio rejeita anexo externo, efêmero ou comprimido
+  ---
+  duration_ms: 0.583299
+  type: 'test'
+  ...
+# Subtest: aumento e redução de pitch são mensuráveis
+ok 30 - aumento e redução de pitch são mensuráveis
+  ---
+  duration_ms: 107.389151
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 536.334844
+
+Revisão GitHub CI:
+- 30/30 testes Node de plugins passaram após recompilar TypeScript 5.8.3.
+- 5/5 testes Python do plano de manifesto passaram.
+- Shell syntax (bash -n) e estrutura YAML verificadas.
+- Inclusão dos fontes Foxy e LICENSE no índice Git confirmada.
+- Nix, Cargo, Android SDK/NDK e execução GitHub Actions não disponíveis/testados neste ambiente.

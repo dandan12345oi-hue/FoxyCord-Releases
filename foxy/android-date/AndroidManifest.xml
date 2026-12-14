@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.foxycord.android">
+    <application>
+        <activity
+            android:name="foxy.date.DatePickerActivity"
+            android:exported="false"
+            android:label="Horário da atividade Foxy"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+    </application>
+</manifest>
